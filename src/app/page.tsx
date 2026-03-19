@@ -1,0 +1,25 @@
+import { HeroSection } from "@/components/HeroSection"
+import { AboutSection } from "@/components/AboutSection"
+import { SkillsSection } from "@/components/SkillsSection"
+import { ProjectsSection } from "@/components/ProjectsSection"
+import { TrainingSection } from "@/components/TrainingSection"
+import { CertificatesSection } from "@/components/CertificatesSection"
+import { AchievementsSection } from "@/components/AchievementsSection"
+import { EducationSection } from "@/components/EducationSection"
+import { ContactSection } from "@/components/ContactSection"
+
+export default function Home() {
+  return (
+    <div className="flex flex-col min-h-screen">
+      <HeroSection />
+      <AboutSection />
+      <SkillsSection />
+      <ProjectsSection />
+      <TrainingSection />
+      <CertificatesSection />
+      <AchievementsSection />
+      <EducationSection />
+      <ContactSection />
+    </div>
+  )
+}
